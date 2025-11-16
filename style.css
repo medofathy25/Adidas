@@ -1,0 +1,133 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  text-decoration: none;
+  list-style: none;
+  font-family: sans-serif;
+}
+
+.landing {
+  background: linear-gradient(#111, #222);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: rgba(214, 0, 0, 0.4);
+  position: absolute;
+  clip-path: circle(40% at right 80%);
+  z-index: 0;
+}
+
+.container {
+  width: 80%;
+  height: 80%;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  width: 85%;
+  margin-top: 20px;
+}
+
+header ul {
+  display: flex;
+}
+header ul li a {
+  margin-left: 15px;
+  padding-right: 20px;
+  color: rgb(196, 196, 196);
+}
+
+header ul li a:hover {
+  color: #fff;
+  transition: 0.5s;
+}
+
+header .logo {
+  font-size: 25px;
+  font-weight: 20px;
+  color: rgb(196, 196, 196);
+  padding-left: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+header .logo:hover {
+  color: #fff;
+  transition: 0.5s;
+}
+
+.container .section {
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  width: 80%;
+  margin: auto;
+  align-items: center;
+}
+
+.container .section img {
+  z-index: 1;
+  width: 350px;
+}
+
+.container .section .text {
+  width: 50%;
+}
+
+.container .section .text h2 {
+  color: #fff;
+  font-size: 45px;
+  margin: 20px 0px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.container .section .text p {
+  color: #fff;
+  margin: 20px 0px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 900px) {
+  .container .section img {
+    width: 300px;
+  }
+}
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+  }
+  nav {
+    margin: 10px 0px;
+  }
+  .section {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .container .section .text h2 {
+    font-size: 30px;
+  }
+  .container .section .text p {
+    font-size: 15px;
+  }
+  .container .section img {
+    width: 200px;
+    margin-top: -100px;
+  }
+  .landing::after {
+    clip-path: circle(40% at bottom);
+  }
+}
